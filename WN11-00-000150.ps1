@@ -1,9 +1,9 @@
 <#
 .SYNOPSIS
-    This PowerShell script ensures the System Event Log has sufficient storage capacity 
-    (at least 32 MB) to retain important security and system events, supporting effective monitoring, 
-    auditing, and incident investigations.
-
+    This PowerShell script Ensures Structured Exception Handler Overwrite Protection (SEHOP)
+    remains enabled, helping prevent attackers from exploiting memory corruption vulnerabilities 
+    to execute malicious code.
+    
 .NOTES
     Author          : Alfred Acquah
     LinkedIn        : linkedin.com/in/alfredacquah
